@@ -1,0 +1,43 @@
+body {
+  background: #f0f2f5;
+}
+
+h1 {
+  color: #1f2a44;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.rotulo {
+  margin-bottom: 4px;
+  color: #666;
+  font-size: 14px;
+}
+
+.texto-receita {
+  color: #16a34a;
+}
+
+.texto-despesa {
+  color: #e5484d;
+}
+
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.valor-receita {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.valor-despesa {
+  color: #e5484d;
+  font-weight: bold;
+}
